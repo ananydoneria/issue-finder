@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "issue-finder",
+  "description": "Sources one high-depth open-source GitHub issue as seed for Project Olympus / Castor agent-benchmark challenges.",
+  "owner": {
+    "name": "Anany Doneria"
+  },
+  "plugins": [
+    {
+      "name": "issue-finder",
+      "description": "Find one open GitHub issue fit for a Project Olympus challenge — implementation depth, not popularity.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

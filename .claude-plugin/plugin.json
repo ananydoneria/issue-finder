@@ -1,0 +1,8 @@
+{
+  "name": "issue-finder",
+  "description": "Sources one high-depth open-source GitHub issue as a seed for a Project Olympus / Castor agent-benchmark challenge.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Anany Doneria"
+  }
+}
